@@ -5,5 +5,7 @@ Welcome to the JS-Clicker wiki!
 * Release 4: Copper
 * Release 5 (Current): Save
 * Release 6: Rubber
-* Release 7: Navigation
-* Release 8: Energy
+* Release 7: Energy
+* Release 8: Navigation Part 1
+* Release 9: Navigation Part 2
+* Release 10: Console Hack Fix
