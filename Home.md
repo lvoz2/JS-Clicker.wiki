@@ -9,3 +9,4 @@ Welcome to the JS-Clicker wiki!
 * Release 8: Navigation Part 1
 * Release 9: Navigation Part 2
 * Release 10: Console Hack Fix
+* Release 11: Storage
